@@ -1,0 +1,45 @@
+{
+  "image": "train\\images\\20260201_063204_005218_jpg.rf.fd249db98f65fd25980f49593f24c7fd.jpg",
+  "belt_found": true,
+  "belt_conf": 0.8422,
+  "n_anomalies": 4,
+  "severity_counts": {
+    "HIGH": 4,
+    "MEDIUM": 0,
+    "LOW": 0
+  },
+  "anomaly_boxes": [
+    {
+      "x": 2950,
+      "y": 2116,
+      "w": 34,
+      "h": 44,
+      "score": 6.0519,
+      "severity": "HIGH"
+    },
+    {
+      "x": 2986,
+      "y": 1437,
+      "w": 33,
+      "h": 96,
+      "score": 5.4299,
+      "severity": "HIGH"
+    },
+    {
+      "x": 2998,
+      "y": 1308,
+      "w": 31,
+      "h": 54,
+      "score": 5.7693,
+      "severity": "HIGH"
+    },
+    {
+      "x": 3015,
+      "y": 1143,
+      "w": 31,
+      "h": 56,
+      "score": 5.4621,
+      "severity": "HIGH"
+    }
+  ]
+}

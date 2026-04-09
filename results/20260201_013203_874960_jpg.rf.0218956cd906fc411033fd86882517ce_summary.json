@@ -1,0 +1,21 @@
+{
+  "image": "train\\images\\20260201_013203_874960_jpg.rf.0218956cd906fc411033fd86882517ce.jpg",
+  "belt_found": true,
+  "belt_conf": 0.8215,
+  "n_anomalies": 1,
+  "severity_counts": {
+    "HIGH": 1,
+    "MEDIUM": 0,
+    "LOW": 0
+  },
+  "anomaly_boxes": [
+    {
+      "x": 3014,
+      "y": 1433,
+      "w": 33,
+      "h": 43,
+      "score": 8.8518,
+      "severity": "HIGH"
+    }
+  ]
+}

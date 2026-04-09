@@ -1,0 +1,5 @@
+train: C:/Users/adity/OneDrive/Desktop/Ripik/train/images
+val: C:/Users/adity/OneDrive/Desktop/Ripik/train/images
+
+nc: 1
+names: ['belt_roi']
